@@ -1,0 +1,145 @@
+body {
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.container {
+    background-color: #ccd5ae;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 20px auto;
+    width: 90%;
+    max-width: 1200px;
+}
+
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+
+.product-item {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    max-height: 300px;
+    max-width: 300px;
+}
+
+.product-item:hover {
+    background-color: rgba(255, 255, 255, 0.45);
+    transform: scale(1.02);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.product-item img {
+    max-width: 200px;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.product-item h2 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin: 10px 0;
+}
+
+.product-item p {
+    font-size: 14px;
+    color: #555;
+}
+
+
+.pagination {
+    text-align: center;
+    margin: 30px 0;
+}
+
+
+.pagination a, .pagination span {
+    background-color: #f6bd60;
+    color: #544f4f;
+    border: none;
+    border-radius: 50px;
+    padding: 10px 20px;
+    margin: 0 5px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    min-width: 40px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.pagination a:hover {
+    background-color: #544f4f;
+    color: #f6bd60;
+}
+
+
+.pagination span.current-page {
+    background-color: #f6bd60;
+    color: #544f4f;
+    border: 1.5px solid #333;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+.pagination a:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+.pagination a:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(255, 186, 96, 0.5);
+}
+
+.crawler-form {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+
+button[type="submit"] {
+    background-color: #f6bd60;
+    color: #544f4f;
+    padding: 15px 30px;
+    margin: 10px;
+    border: none;
+    border-radius: 30px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: auto;
+    min-width: 220px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+button[type="submit"]:hover {
+    background-color: #544f4f;
+    color: #f6bd60;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
